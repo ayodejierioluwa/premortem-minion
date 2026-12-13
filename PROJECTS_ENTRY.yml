@@ -1,0 +1,23 @@
+# Paste this entry into cortensor/community-projects/PROJECTS.yml under `apps:`
+- name: premortem-minion
+  category: apps
+  path: apps/premortem-minion
+  status: active
+  version: 0.1.0
+  license: MIT
+  summary: >
+    Adversarial 3-minion chaos-engineering swarm built on the OpenMinion 0.1 Python SDK
+    that discovers failure modes, crashes local services, applies syntax-checked patches
+    behind fail-closed approval gates, re-verifies 0 remaining bugs, and outputs an
+    OpenMinion SDK stress-test dossier.
+  sdk:
+    - openminion>=0.1.26
+  tags:
+    - openminion
+    - chaos-engineering
+    - security
+    - multi-agent
+    - hackathon-5
+  maintainers:
+    - "@ayodejierioluwa"
+
