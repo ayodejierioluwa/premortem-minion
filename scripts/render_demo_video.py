@@ -527,7 +527,7 @@ def _render_outro_scene(backdrop_rgba: Image.Image, t: float, outro_start: float
     badges = [
         ("OpenMinion 0.1.26 SDK", (52, 211, 153)),
         ("4/4 Exploited -> 0/4 Remaining", (56, 189, 248)),
-        ("MIT License  •  Open Source", (167, 139, 250)),
+        ("7 Code-Cited SDK Findings", (167, 139, 250)),
     ]
     bx = 475
     for label, rgb in badges:

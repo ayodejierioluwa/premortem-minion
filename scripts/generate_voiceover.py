@@ -189,7 +189,7 @@ BEATS: tuple[BeatSpec, ...] = (
         scene="scene_6_outro",
         text=(
             "So yeah, that's PreMortemMinion—break your own app before users do. "
-            "Everything's open source under MIT on GitHub if you want to try it on your own services."
+            "The code's up on GitHub if you want to try it on your own services."
         ),
         rate="+0%",
         pitch="+0Hz",

@@ -72,4 +72,4 @@
 - **Narration:**
   > "And on the testing side, the pytest suite checks path-traversal blocking, SSRF rules, fail-closed approvals, and the full end-to-end run: nine tests passing in twelve seconds."
   >
-  > "So yeah, that's PreMortemMinion—break your own app before users do. Everything's open source under MIT on GitHub if you want to try it on your own services."
+  > "So yeah, that's PreMortemMinion—break your own app before users do. The code's up on GitHub if you want to try it on your own services."
