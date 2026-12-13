@@ -38,6 +38,7 @@ Building PreMortemMinion uncovered **7 concrete, file-and-line-cited findings** 
 
 ## Links & Submission Targets
 - **GitHub Repository:** https://github.com/ayodejierioluwa/premortem-minion
+- **Demo Video (Loom):** https://www.loom.com/share/2b6281f9f5644442a57526220c51d2a6
 - **DoraHacks Event Page:** https://dorahacks.io/hackathon/2418/detail
 - **Cortensor Community Projects Repo:** https://github.com/cortensor/community-projects
 

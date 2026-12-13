@@ -6,6 +6,8 @@ Point `PreMortemMinion` at any local Python HTTP service and it launches a 3-min
 
 Built for **Cortensor Hackathon #5** (OpenMinion 0.1 Python SDK + `cortensor/community-projects`).
 
+**Demo Video (Loom):** https://www.loom.com/share/2b6281f9f5644442a57526220c51d2a6
+
 ---
 
 ## Architecture
@@ -47,7 +49,8 @@ Running `premortem demo` copies the built-in **PulsePay Webhook & Order Service*
 ### 1. Setup
 
 ```bash
-cd /Users/macbook/.gemini/antigravity/scratch/premortem-minion
+git clone https://github.com/ayodejierioluwa/premortem-minion.git
+cd premortem-minion
 python3 -m venv .venv
 source .venv/bin/activate
 pip install openminion pytest
